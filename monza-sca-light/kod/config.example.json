@@ -1,0 +1,147 @@
+{
+ "_not": "IP adresleri ve port ORNEKTIR; modemden gercek IP'yi yazin, portu pilot kartta dogrulayin.",
+ "cards": {
+  "K1": {
+   "host": "192.168.1.201",
+   "port": 8080
+  },
+  "K2": {
+   "host": "192.168.1.202",
+   "port": 8080
+  },
+  "K3": {
+   "host": "192.168.1.203",
+   "port": 8080
+  },
+  "K4": {
+   "host": "192.168.1.204",
+   "port": 8080
+  },
+  "K5": {
+   "host": "192.168.1.205",
+   "port": 8080
+  }
+ },
+ "groups": [
+  {
+   "id": 1,
+   "name": "Şerit 1",
+   "card": "K1",
+   "channel": 1
+  },
+  {
+   "id": 2,
+   "name": "Şerit 2",
+   "card": "K1",
+   "channel": 2
+  },
+  {
+   "id": 3,
+   "name": "Şerit 3",
+   "card": "K1",
+   "channel": 3
+  },
+  {
+   "id": 4,
+   "name": "Şerit 4",
+   "card": "K1",
+   "channel": 4
+  },
+  {
+   "id": 5,
+   "name": "Şerit 5",
+   "card": "K2",
+   "channel": 1
+  },
+  {
+   "id": 6,
+   "name": "Şerit 6",
+   "card": "K2",
+   "channel": 2
+  },
+  {
+   "id": 7,
+   "name": "Şerit 7",
+   "card": "K2",
+   "channel": 3
+  },
+  {
+   "id": 8,
+   "name": "Şerit 8",
+   "card": "K2",
+   "channel": 4
+  },
+  {
+   "id": 9,
+   "name": "Şerit 9",
+   "card": "K3",
+   "channel": 1
+  },
+  {
+   "id": 10,
+   "name": "Şerit 10",
+   "card": "K3",
+   "channel": 2
+  },
+  {
+   "id": 11,
+   "name": "Spot 1",
+   "card": "K3",
+   "channel": 3
+  },
+  {
+   "id": 12,
+   "name": "Spot 2",
+   "card": "K3",
+   "channel": 4
+  },
+  {
+   "id": 13,
+   "name": "Spot 3",
+   "card": "K4",
+   "channel": 1
+  },
+  {
+   "id": 14,
+   "name": "Spot 4",
+   "card": "K4",
+   "channel": 2
+  },
+  {
+   "id": 15,
+   "name": "Spot 5",
+   "card": "K4",
+   "channel": 3
+  },
+  {
+   "id": 16,
+   "name": "Diğer 1",
+   "card": "K4",
+   "channel": 4
+  },
+  {
+   "id": 17,
+   "name": "Diğer 2",
+   "card": "K5",
+   "channel": 1
+  },
+  {
+   "id": 18,
+   "name": "Diğer 3",
+   "card": "K5",
+   "channel": 2
+  },
+  {
+   "id": 19,
+   "name": "Diğer 4",
+   "card": "K5",
+   "channel": 3
+  },
+  {
+   "id": 20,
+   "name": "Diğer 5",
+   "card": "K5",
+   "channel": 4
+  }
+ ]
+}
